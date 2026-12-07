@@ -125,7 +125,15 @@ ul, ol { padding: 0; margin: 0; list-style: none; }
 .entry-detail li + li { margin-top: 4px; }
 .entry-skills ul { display: flex; flex-wrap: wrap; gap: 6px 8px; margin-top: 6px; }
 .entry-skills li { padding: 2px 10px; border: 1px solid var(--rule); border-radius: 20px; font-size: .9375rem; color: var(--ink); }
-.abstract-toggle { margin-top: 8px; padding: 0; border: 0; background: transparent; font: inherit; font-size: 1rem; font-weight: 600; cursor: pointer; }
+.publication-list .entry-skills { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 10px; margin-top: 8px; color: var(--muted); }
+.publication-list .entry-skills h3 { font-size: .875rem; font-weight: 600; }
+.publication-list .entry-skills ul { gap: 2px 0; margin: 0; }
+.publication-list .entry-skills li { padding: 0; border: 0; font-size: .875rem; color: inherit; }
+.publication-list .entry-skills li + li::before { content: '·'; margin-inline: 8px; }
+.project-walkthrough { margin-top: 14px; }
+.project-walkthrough summary { width: fit-content; color: var(--accent); font-weight: 600; cursor: pointer; }
+.project-walkthrough img { display: block; width: 100%; height: auto; margin-top: 10px; border: 1px solid var(--rule); }
+.abstract-toggle { padding: 0; border: 0; background: transparent; font: inherit; font-weight: 600; cursor: pointer; }
 .abstract-toggle[hidden] { display: none; }
 .abstract-panel { margin-top: 18px; padding: 14px clamp(12px, 2vw, 22px) 20px; border: 1px solid var(--rule); border-inline-start: 3px solid var(--accent); background: var(--board); }
 .abstract-panel-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 6px; }

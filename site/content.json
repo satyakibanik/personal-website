@@ -182,12 +182,12 @@
           "date": "2027",
           "title": "Integrated Wildfire Risk Assessment and Preventive Redispatch for Supporting Public Safety Power Shutoff Operations in Transmission Networks",
           "skills": ["Python", "pandapower"],
-          "subtitle": "Accepted at IEEE GridEdge 2027",
-          "description": "To be presented."
+          "subtitle": "IEEE GridEdge 2027 · Accepted for presentation"
         },
         {
           "date": "2026",
           "title": "Physics-Aware Evaluation of GridSFM for Post-Contingency AC Optimal Power Flow",
+          "subtitle": "Research manuscript",
           "abstract": "Repeated AC optimal power flow (AC-OPF) solves can slow contingency screening. GridSFM (Grid Small Foundation Model), a pretrained neural model from Microsoft Research, estimates post-outage voltages, generator dispatch, and branch flows from network topology and loading conditions. It also assigns a feasibility score. In this paper, GridSFM-Open v1.1 was evaluated on 899 single branch or generator outages in a 500-bus test system. Predictions were compared with AC-OPF results obtained using PowerModels.jl and Ipopt. A reference solution was accepted if a nonempty solution was returned with a feasible-point, optimal, locally solved, or almost locally solved status. The predicted operating points were independently checked for AC power balance and compliance with operating limits. For the 780 outages marked feasible by GridSFM for which the solver returned an accepted solution, the mean absolute percentage error in generation cost was 0.98%. Each of those predictions had an active-power mismatch above 10 MW at one or more buses and a reactive-power mismatch above 10 MVAr at one or more buses. At the default score threshold, 112 of the 114 outages without an accepted AC-OPF solution were marked feasible by GridSFM. In 110 of those 114 outages, at least one island was found to be unable to balance active power within its generation limits. The median ratio of AC-OPF solve time to GridSFM prediction time was 3.75. Verification and repair times were not measured. The study recommends that the predicted voltages and dispatch be checked against the post-outage AC power-balance equations and operating limits before a GridSFM prediction is used to rule out an outage for further analysis.",
           "skills": ["Python", "Julia (PowerModels.jl)"],
           "link": {"label": "ResearchGate", "url": "https://www.researchgate.net/publication/418892005_Physics-Aware_Evaluation_of_GridSFM_for_Post-Contingency_AC_Optimal_Power_Flow"},
@@ -271,6 +271,13 @@
           "skills": ["Python", "JavaScript", "GitHub Actions"],
           "subtitle": "Grid data visualization",
           "description": "An interactive dashboard for exploring electricity demand, generation, and operational trends in Bangladesh.",
+          "walkthrough": {
+            "label": "Watch the dashboard walkthrough",
+            "src": "../assets/begd-walkthrough.gif",
+            "alt": "Walkthrough of the Bangladesh Electric Grid Dashboard and its grid data views.",
+            "width": 1624,
+            "height": 854
+          },
           "link": {"label": "Open dashboard", "url": "https://satyakibanik.github.io/Projects/begd/?v=2&date=2026-12-05#overview"}
         },
         {

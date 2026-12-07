@@ -29,6 +29,7 @@ function initializeGridSimulation(study) {
   const generationValue = element('widgetGen');
   const loadValue = element('widgetLoad');
   const frequencyValue = element('widgetFreq');
+  const batteryStatusLabel = element('batteryStatus');
   const assetButtons = [...study.querySelectorAll('[data-asset]')];
   const speedButtons = [...study.querySelectorAll('[data-speed]')];
   const assetValues = {
@@ -438,6 +439,10 @@ function initializeGridSimulation(study) {
     return power > 0 ? '#237047' : power < 0 ? '#b93120' : '#55564e';
   }
 
+  function batteryStatus(power) {
+    return power > 0 ? 'Discharging' : power < 0 ? 'Charging' : 'Idle';
+  }
+
   function assetReading(key, metrics) {
     if (key === 'bess') return `${metrics.batteryPower > 0 ? '+' : ''}${metrics.batteryPower} MW`;
     if (key === 'tower' || key === 'lines') return '500 kV';
@@ -486,6 +491,7 @@ function initializeGridSimulation(study) {
     const battery = assetValues.bess;
     battery.closest('button').style.setProperty('--asset-color', batteryColor(metrics.batteryPower));
     battery.style.color = batteryColor(metrics.batteryPower);
+    writeText(batteryStatusLabel, batteryStatus(metrics.batteryPower));
     for (const [asset, value] of Object.entries(assetValues)) {
       writeText(value, assetReading(asset, metrics));
       if (asset !== 'bess') value.toggleAttribute('data-nonzero', metrics[asset] !== 0);
@@ -496,9 +502,8 @@ function initializeGridSimulation(study) {
       const balance = metrics.batteryPower;
       let reading = assetReading(selectedAsset, metrics);
       if (selectedAsset === 'bess') {
-        const status = balance > 0 ? 'Discharging' : 'Charging';
         inspectorValue.style.color = batteryColor(balance);
-        reading = balance === 0 ? 'Idle · 0 MW' : `${status} ${Math.abs(balance)} MW`;
+        reading = `${batteryStatus(balance)} · ${Math.abs(balance)} MW`;
       } else if (selectedAsset === 'tower' || selectedAsset === 'lines') {
         reading = `System generation · ${metrics.totalGen} MW`;
       }

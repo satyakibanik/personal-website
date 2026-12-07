@@ -51,7 +51,9 @@
       <span>Hydro</span><strong id="valHydro"></strong><canvas data-trend="hydro" width="120" height="26" aria-hidden="true"></canvas>
     </button>
     <button type="button" data-asset="bess" aria-controls="grid-inspector" aria-pressed="false" style="--asset-color: #28766e">
-      <span>Battery</span><strong id="valBess"></strong><canvas data-trend="bess" width="120" height="26" aria-hidden="true"></canvas>
+      <span>Battery</span>
+      <span class="battery-reading"><strong id="valBess"></strong><small id="batteryStatus"></small></span>
+      <canvas data-trend="bess" width="120" height="26" aria-hidden="true"></canvas>
     </button>
     <button type="button" data-asset="industrial" aria-controls="grid-inspector" aria-pressed="false" style="--asset-color: #b93120">
       <span>Industry</span><strong id="valInd"></strong><canvas data-trend="industrial" width="120" height="26" aria-hidden="true"></canvas>

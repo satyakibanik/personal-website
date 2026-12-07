@@ -66,6 +66,7 @@
 .grid-assets button {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto auto 1fr;
   gap: 2px 8px;
   align-items: center;
   min-width: 0;
@@ -79,13 +80,15 @@
 }
 .grid-assets button::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--asset-color); }
 .grid-assets button:last-child { border-right: 0; }
-.grid-assets button canvas { display: block; grid-column: 1 / -1; width: 100%; height: 30px; margin-top: 4px; }
+.grid-assets button canvas { display: block; grid-column: 1 / -1; align-self: end; width: 100%; height: 30px; margin-top: 4px; }
 .grid-assets button strong { grid-column: 2; font: 400 .9375rem/1.4 var(--mono); white-space: nowrap; }
+.battery-reading { grid-column: 2; display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 6px; }
+.battery-reading small { color: var(--muted); font-size: .8125rem; }
 .grid-assets button strong[data-nonzero] { font-weight: 700; }
 .grid-assets :is([data-asset="solar"], [data-asset="wind"], [data-asset="hydro"]) strong[data-nonzero] { color: #237047; }
 .grid-assets :is([data-asset="industrial"], [data-asset="residential"]) strong[data-nonzero] { color: #b93120; }
 .grid-assets button:is(:hover, [aria-pressed='true']) { background: var(--board); }
-.grid-assets button[aria-pressed='true'] span { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.grid-assets button[aria-pressed='true'] > span:first-child { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .grid-inspector { position: relative; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: start; gap: 16px 32px; border-top: 1px solid var(--ink); padding: 18px clamp(16px, 2.2vw, 32px); padding-right: clamp(44px, 5vw, 72px); }
 .grid-inspector h3 { margin: 0; font-size: 1.25rem; line-height: 1.2; }
 #inspectorSubtitle { color: var(--muted); font-size: .875rem; }

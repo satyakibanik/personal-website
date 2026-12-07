@@ -113,7 +113,7 @@ def render_home():
     )
 
 
-def entry_links(entry):
+def entry_links(entry, additional_action=""):
     email = entry.get("email_base64")
     if email:
         return (
@@ -123,14 +123,14 @@ def entry_links(entry):
             '<noscript><p>Use LinkedIn below to get in touch.</p></noscript></div>'
         )
     links = [entry[key] for key in ("link", "secondary_link") if key in entry]
-    if not links:
+    if not links and not additional_action:
         return ""
     anchors = [
         f'<a class="text-link" href="{escape(link["url"])}">{escape(link["label"])} '
         '<span aria-hidden="true">↗</span></a>'
         for link in links
     ]
-    return '<div class="entry-links">' + "".join(anchors) + "</div>"
+    return '<div class="entry-links">' + additional_action + "".join(anchors) + "</div>"
 
 
 def render_abstract(entry, panel_id):
@@ -185,9 +185,21 @@ def render_entry(entry, abstract_id=None):
     location_html = f'<span class="entry-location">{escape(location)}</span>' if location else ""
     anchor = f' id="{escape(entry["id"])}"' if "id" in entry else ""
     abstract_button, abstract_panel = render_abstract(entry, abstract_id) if abstract_id else ("", "")
+    actions = entry_links(entry, abstract_button)
+    details = render_entry_details(entry)
+    entry_meta = actions + details if abstract_id else details + actions
+    walkthrough = entry.get("walkthrough")
+    walkthrough_html = ""
+    if walkthrough:
+        walkthrough_html = f'''
+        <details class="project-walkthrough">
+          <summary>{escape(walkthrough["label"])}</summary>
+          <img src="{escape(walkthrough["src"])}" alt="{escape(walkthrough["alt"])}"
+               width="{walkthrough["width"]}" height="{walkthrough["height"]}" loading="lazy" decoding="async">
+        </details>'''
     return f'''<li class="entry"{anchor}>
       <p class="entry-date">{escape(entry["date"])}{location_html}</p>
-      <div><h2>{escape(entry["title"])}</h2>{abstract_button}{subtitle_html}{description_html}{render_entry_details(entry)}{entry_links(entry)}{abstract_panel}</div>
+      <div><h2>{escape(entry["title"])}</h2>{subtitle_html}{description_html}{entry_meta}{walkthrough_html}{abstract_panel}</div>
     </li>'''
 
 
@@ -208,6 +220,8 @@ def render_page(page):
     is_timeline = page.get("timeline", False)
     list_tag = "ol" if is_timeline else "ul"
     list_class = "entries timeline" if is_timeline else "entries"
+    if is_publications:
+        list_class += " publication-list"
     return f'''<main id="main" class="frame content-page">
   <div class="page-intro">
     <h1>{escape(page["title"])}<span class="period">.</span></h1>
