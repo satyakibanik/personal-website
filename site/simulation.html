@@ -1,0 +1,79 @@
+<figure class="grid-study" id="grid-study" aria-label="Illustrative coastal grid simulation">
+  <div class="grid-stage" data-simulation-ui hidden>
+    <div class="grid-landscape">
+      <canvas id="gridCanvas" width="1440" height="530" aria-hidden="true"></canvas>
+      <div class="grid-callout" id="grid-callout" hidden aria-hidden="true"><strong></strong><span></span></div>
+    </div>
+    <div class="grid-overview" aria-label="Grid balance and frequency">
+      <div class="grid-overview-heading">
+        <strong>Generation / load</strong>
+        <span class="sr-only">Modeled 24-hour profiles</span>
+      </div>
+      <canvas id="balanceChartCanvas" width="250" height="42" role="img" aria-label="24-hour generation and load trends"></canvas>
+      <div class="grid-balance-legend">
+        <span>Generation <strong id="widgetGen"></strong></span>
+        <span>Load <strong id="widgetLoad"></strong></span>
+      </div>
+      <div class="grid-frequency">
+        <div><span>Modeled frequency</span><strong id="widgetFreq"></strong></div>
+        <canvas id="frequencyChartCanvas" width="102" height="24" role="img" aria-label="24-hour modeled frequency trend"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid-controls" data-simulation-ui hidden>
+    <button type="button" class="grid-play" id="playPauseBtn" aria-label="Play simulation">
+      <span id="playIcon" aria-hidden="true">▶</span><span id="playText" aria-hidden="true">Play</span>
+    </button>
+    <div class="grid-scrubber">
+      <label class="sr-only" for="timeSlider">Simulation time</label>
+      <input id="timeSlider" type="range" min="0" max="24" step="0.02" value="9.75" aria-valuetext="09:45">
+      <div class="grid-time-scale" aria-hidden="true">
+        <span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span>
+      </div>
+    </div>
+    <output class="grid-clock" id="clockText" for="timeSlider" aria-label="Current simulation time" aria-live="off">09:45</output>
+    <div class="grid-speeds" role="group" aria-label="Playback speed">
+      <button type="button" data-speed="0.5" aria-pressed="false">0.5×</button>
+      <button type="button" data-speed="1" aria-pressed="true">1×</button>
+      <button type="button" data-speed="2.5" aria-pressed="false">2.5×</button>
+    </div>
+  </div>
+
+  <div class="grid-assets" role="group" aria-label="Inspect a grid asset" data-simulation-ui hidden>
+    <button type="button" data-asset="solar" aria-controls="grid-inspector" aria-pressed="false" style="--asset-color: #9a5812">
+      <span>Solar</span><strong id="valSolar"></strong><canvas data-trend="solar" width="120" height="26" aria-hidden="true"></canvas>
+    </button>
+    <button type="button" data-asset="wind" aria-controls="grid-inspector" aria-pressed="false" style="--asset-color: #28766e">
+      <span>Wind</span><strong id="valWind"></strong><canvas data-trend="wind" width="120" height="26" aria-hidden="true"></canvas>
+    </button>
+    <button type="button" data-asset="hydro" aria-controls="grid-inspector" aria-pressed="false" style="--asset-color: #39779a">
+      <span>Hydro</span><strong id="valHydro"></strong><canvas data-trend="hydro" width="120" height="26" aria-hidden="true"></canvas>
+    </button>
+    <button type="button" data-asset="bess" aria-controls="grid-inspector" aria-pressed="false" style="--asset-color: #28766e">
+      <span>Battery</span><strong id="valBess"></strong><canvas data-trend="bess" width="120" height="26" aria-hidden="true"></canvas>
+    </button>
+    <button type="button" data-asset="industrial" aria-controls="grid-inspector" aria-pressed="false" style="--asset-color: #b93120">
+      <span>Industry</span><strong id="valInd"></strong><canvas data-trend="industrial" width="120" height="26" aria-hidden="true"></canvas>
+    </button>
+    <button type="button" data-asset="residential" aria-controls="grid-inspector" aria-pressed="false" style="--asset-color: #9a5812">
+      <span>Residential</span><strong id="valRes"></strong><canvas data-trend="residential" width="120" height="26" aria-hidden="true"></canvas>
+    </button>
+  </div>
+
+  <section class="grid-inspector" id="grid-inspector" aria-labelledby="inspectorTitle" hidden>
+    <div class="grid-inspector-copy">
+      <h3 id="inspectorTitle" tabindex="-1"></h3>
+      <p id="inspectorSubtitle"></p>
+      <p id="inspectorDesc"></p>
+    </div>
+    <div class="grid-inspector-chart">
+      <p id="inspectorLiveVal"></p>
+      <canvas id="sparklineCanvas" width="320" height="64" role="img" aria-label="Illustrative 24-hour profile"></canvas>
+      <div class="grid-time-scale" aria-hidden="true"><span>00:00</span><span>12:00</span><span>24:00</span></div>
+    </div>
+    <button type="button" class="grid-close" id="closeInspector" aria-label="Close asset details">×</button>
+  </section>
+
+  <noscript><p class="grid-no-script">Enable JavaScript to explore the simulation.</p></noscript>
+</figure>

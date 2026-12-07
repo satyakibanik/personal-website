@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en" class="home-page">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="I’m Satyaki Banik. I study how new generation and transmission connect to the grid, and what it takes to keep the system reliable.">
+  <meta name="theme-color" content="#f5f2e8">
+  <title>Satyaki Banik · Power systems engineer</title>
+  <base target="_blank">
+  <style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
+  <link rel="icon" href="./assets/mark.png" type="image/png">
+  <link rel="stylesheet" href="./assets/site.css?v=e789c025b202">
+  <script src="./assets/site.js?v=0d92c2cd024d" defer></script>
+  <link rel="stylesheet" href="./assets/grid-simulation.css?v=d8ca0d940f8f">
+  <script src="./assets/grid-simulation.js?v=2f9a230725bd" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" target="_self">Skip to content</a>
+  <header class="site-sidebar">
+    <div class="sidebar-inner">
+      <a class="identity" href="./" target="_self" aria-current="page">
+        <span class="brand-mark" aria-hidden="true"><i></i></span>
+        <span>Satyaki Banik</span>
+        <small>Power systems engineer</small>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu <span aria-hidden="true">+</span></button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <ul><li><a href="./" target="_self" aria-current="page"><svg class="nav-icon" aria-hidden="true"><use href="./assets/grid-nav.svg#home"></use></svg><span>Home</span></a></li><li><a href="./experience/" target="_self"><svg class="nav-icon" aria-hidden="true"><use href="./assets/grid-nav.svg#generator"></use></svg><span>Experience</span></a></li><li><a href="./education/" target="_self"><svg class="nav-icon" aria-hidden="true"><use href="./assets/grid-nav.svg#solar"></use></svg><span>Education</span></a></li><li><a href="./publications/" target="_self"><svg class="nav-icon" aria-hidden="true"><use href="./assets/grid-nav.svg#nuclear"></use></svg><span>Publications</span></a></li><li><a href="./projects/" target="_self"><svg class="nav-icon" aria-hidden="true"><use href="./assets/grid-nav.svg#tower"></use></svg><span>Projects</span></a></li><li><a href="./honors/" target="_self"><svg class="nav-icon" aria-hidden="true"><use href="./assets/grid-nav.svg#wind"></use></svg><span>Honors</span></a></li><li><a href="./cv/" target="_self"><svg class="nav-icon" aria-hidden="true"><use href="./assets/grid-nav.svg#hydro"></use></svg><span>CV</span></a></li><li><a href="./contact/" target="_self"><svg class="nav-icon" aria-hidden="true"><use href="./assets/grid-nav.svg#battery"></use></svg><span>Contact</span></a></li></ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+  <h1 class="sr-only">Satyaki Banik · Power systems engineer</h1>
+  <figure class="grid-study" id="grid-study" aria-label="Illustrative coastal grid simulation">
+  <div class="grid-stage" data-simulation-ui hidden>
+    <div class="grid-landscape">
+      <canvas id="gridCanvas" width="1440" height="530" aria-hidden="true"></canvas>
+      <div class="grid-callout" id="grid-callout" hidden aria-hidden="true"><strong></strong><span></span></div>
+    </div>
+    <div class="grid-overview" aria-label="Grid balance and frequency">
+      <div class="grid-overview-heading">
+        <strong>Generation / load</strong>
+        <span class="sr-only">Modeled 24-hour profiles</span>
+      </div>
+      <canvas id="balanceChartCanvas" width="250" height="42" role="img" aria-label="24-hour generation and load trends"></canvas>
+      <div class="grid-balance-legend">
+        <span>Generation <strong id="widgetGen"></strong></span>
+        <span>Load <strong id="widgetLoad"></strong></span>
+      </div>
+      <div class="grid-frequency">
+        <div><span>Modeled frequency</span><strong id="widgetFreq"></strong></div>
+        <canvas id="frequencyChartCanvas" width="102" height="24" role="img" aria-label="24-hour modeled frequency trend"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid-controls" data-simulation-ui hidden>
+    <button type="button" class="grid-play" id="playPauseBtn" aria-label="Play simulation">
+      <span id="playIcon" aria-hidden="true">▶</span><span id="playText" aria-hidden="true">Play</span>
+    </button>
+    <div class="grid-scrubber">
+      <label class="sr-only" for="timeSlider">Simulation time</label>
+      <input id="timeSlider" type="range" min="0" max="24" step="0.02" value="9.75" aria-valuetext="09:45">
+      <div class="grid-time-scale" aria-hidden="true">
+        <span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>24:00</span>
+      </div>
+    </div>
+    <output class="grid-clock" id="clockText" for="timeSlider" aria-label="Current simulation time" aria-live="off">09:45</output>
+    <div class="grid-speeds" role="group" aria-label="Playback speed">
+      <button type="button" data-speed="0.5" aria-pressed="false">0.5×</button>
+      <button type="button" data-speed="1" aria-pressed="true">1×</button>
+      <button type="button" data-speed="2.5" aria-pressed="false">2.5×</button>
+    </div>
+  </div>
+
+  <div class="grid-assets" role="group" aria-label="Inspect a grid asset" data-simulation-ui hidden>
+    <button type="button" data-asset="solar" aria-controls="grid-inspector" aria-pressed="false" style="--asset-color: #9a5812">
+      <span>Solar</span><strong id="valSolar"></strong><canvas data-trend="solar" width="120" height="26" aria-hidden="true"></canvas>
+    </button>
+    <button type="button" data-asset="wind" aria-controls="grid-inspector" aria-pressed="false" style="--asset-color: #28766e">
+      <span>Wind</span><strong id="valWind"></strong><canvas data-trend="wind" width="120" height="26" aria-hidden="true"></canvas>
+    </button>
+    <button type="button" data-asset="hydro" aria-controls="grid-inspector" aria-pressed="false" style="--asset-color: #39779a">
+      <span>Hydro</span><strong id="valHydro"></strong><canvas data-trend="hydro" width="120" height="26" aria-hidden="true"></canvas>
+    </button>
+    <button type="button" data-asset="bess" aria-controls="grid-inspector" aria-pressed="false" style="--asset-color: #28766e">
+      <span>Battery</span><strong id="valBess"></strong><canvas data-trend="bess" width="120" height="26" aria-hidden="true"></canvas>
+    </button>
+    <button type="button" data-asset="industrial" aria-controls="grid-inspector" aria-pressed="false" style="--asset-color: #b93120">
+      <span>Industry</span><strong id="valInd"></strong><canvas data-trend="industrial" width="120" height="26" aria-hidden="true"></canvas>
+    </button>
+    <button type="button" data-asset="residential" aria-controls="grid-inspector" aria-pressed="false" style="--asset-color: #9a5812">
+      <span>Residential</span><strong id="valRes"></strong><canvas data-trend="residential" width="120" height="26" aria-hidden="true"></canvas>
+    </button>
+  </div>
+
+  <section class="grid-inspector" id="grid-inspector" aria-labelledby="inspectorTitle" hidden>
+    <div class="grid-inspector-copy">
+      <h3 id="inspectorTitle" tabindex="-1"></h3>
+      <p id="inspectorSubtitle"></p>
+      <p id="inspectorDesc"></p>
+    </div>
+    <div class="grid-inspector-chart">
+      <p id="inspectorLiveVal"></p>
+      <canvas id="sparklineCanvas" width="320" height="64" role="img" aria-label="Illustrative 24-hour profile"></canvas>
+      <div class="grid-time-scale" aria-hidden="true"><span>00:00</span><span>12:00</span><span>24:00</span></div>
+    </div>
+    <button type="button" class="grid-close" id="closeInspector" aria-label="Close asset details">×</button>
+  </section>
+
+  <noscript><p class="grid-no-script">Enable JavaScript to explore the simulation.</p></noscript>
+</figure>
+
+  <section class="frame bio" id="about" aria-labelledby="bio-title">
+    <div class="bio-feature">
+      <h2 id="bio-title">About me<span class="period">.</span></h2>
+      <figure class="bio-portrait">
+        <img src="./assets/satyaki-banik.jpg" alt="Satyaki Banik" width="1060" height="2048" loading="lazy" decoding="async">
+      </figure>
+      <p class="bio-background"><a class="bio-link " href="./experience/#nyiso">I am Satyaki Banik, a passionate power systems engineer based in Troy, New York.</a> I completed my graduate studies at the Department of ECE, <a class="bio-link wolfpack" href="./education/#nc-state">North Carolina State University, Raleigh, NC, USA (Go Pack!)</a>, where I also worked as a <a class="bio-link freedm" href="./experience/#freedm">Graduate Research Assistant at the FREEDM Systems Center</a>. I obtained my B.Sc. in Electrical and Electronic (EEE) Engineering from <a class="bio-link buet" href="./education/#buet">Bangladesh University of Engineering and Technology (BUET)</a>, Dhaka, Bangladesh in 2021. Prior to joining NC State, I served as an <a class="bio-link " href="./experience/#buet-lecturer">Adjunct Lecturer at the Department of EEE, BUET (alma mater)</a>.</p>
+    </div>
+    <div class="bio-details">
+      <section>
+        <h3>Full time Engineer</h3>
+        <p>At NYISO, I support the integration of new generation and transmission projects into New York’s power grid, contributing to clean energy goals while ensuring system reliability. My work involves power system planning and studies using tools such as PSSE, ASPEN OneLiner, and PowerGEM TARA, along with Python for automation and analysis.</p>
+      </section>
+      <section>
+        <h3>Research interests</h3>
+        <p>My research and professional interests lie in planning, operation, and control of electrical power systems, especially with high penetration of DERs. My long-term goal is to build a research-driven career in power and energy systems, with multidisciplinary collaborations to address challenges in clean energy and sustainability (focusing on SDGs 7, 11 &amp; 13).</p>
+      </section>
+      <section class="bio-outside">
+        <h3>Outside work</h3>
+        <div><p>Apart from academics and professional work, I actively engage in volunteering and various extracurricular activities. Feel free to explore my website to know more.</p><a class="text-link personal-link" href="https://www.satyakibanik.com/">Wanna see what I do outside of work? <span aria-hidden="true">↗</span></a></div>
+      </section>
+    </div>
+  </section>
+  <div class="profile-band">
+    <div class="frame profile-details">
+      <nav aria-label="Social profiles">
+        <ul class="social-links">
+          <li><a href="https://github.com/satyakibanik"><img src="./assets/social/github.png" alt="" width="21" height="21">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/satyakibanik/"><img src="./assets/social/linkedin.png" alt="" width="21" height="21">LinkedIn</a></li>
+        <li><a href="https://scholar.google.com/citations?user=4ALdz4QAAAAJ&amp;hl=en&amp;oi=ao"><img src="./assets/social/google-scholar.png" alt="" width="21" height="21">Google Scholar</a></li>
+        </ul>
+      </nav>
+      <dl class="profile-location">
+        <dt>Based in</dt>
+        <dd>Troy, New York</dd>
+      </dl>
+    </div>
+  </div>
+</main>
+
+  <footer class="site-footer">
+    <div class="frame footer-inner">
+      <a class="identity" href="./"><span class="brand-mark" aria-hidden="true"><i></i></span><span>Satyaki Banik</span></a>
+      <p>Power systems engineering <span aria-hidden="true">/</span> Troy, New York</p>
+      <span class="site-hits">Site hits <strong id="site-hit-count">—</strong></span>
+    </div>
+  </footer>
+</body>
+</html>

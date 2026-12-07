@@ -1,0 +1,41 @@
+<main id="main">
+  <h1 class="sr-only">$name · $role</h1>
+  $simulation
+
+  <section class="frame bio" id="about" aria-labelledby="bio-title">
+    <div class="bio-feature">
+      <h2 id="bio-title">About me<span class="period">.</span></h2>
+      <figure class="bio-portrait">
+        <img src="./assets/satyaki-banik.jpg" alt="Satyaki Banik" width="1060" height="2048" loading="lazy" decoding="async">
+      </figure>
+      <p class="bio-background">$bio_background</p>
+    </div>
+    <div class="bio-details">
+      <section>
+        <h3>Full time Engineer</h3>
+        <p>$bio_work</p>
+      </section>
+      <section>
+        <h3>Research interests</h3>
+        <p>$bio_research</p>
+      </section>
+      <section class="bio-outside">
+        <h3>Outside work</h3>
+        <div><p>$bio_outside</p><a class="text-link personal-link" href="$personal_url">Wanna see what I do outside of work? <span aria-hidden="true">↗</span></a></div>
+      </section>
+    </div>
+  </section>
+  <div class="profile-band">
+    <div class="frame profile-details">
+      <nav aria-label="Social profiles">
+        <ul class="social-links">
+          $socials
+        </ul>
+      </nav>
+      <dl class="profile-location">
+        <dt>Based in</dt>
+        <dd>$location</dd>
+      </dl>
+    </div>
+  </div>
+</main>

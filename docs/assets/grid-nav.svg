@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="home" viewBox="0 0 28 28">
+    <path d="m3 13 11-9 11 9M6 12v11h6v-7h4v7h6V12" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="generator" viewBox="0 0 28 28">
+    <g fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="14" cy="14" r="8"/><path d="M6 14H2m20 0h4M10 14c1.2-3 2.4-3 4 0s2.8 3 4 0"/>
+    </g>
+  </symbol>
+  <symbol id="solar" viewBox="0 0 28 28">
+    <g fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 7h12l4 12H4L8 7Zm-2 6h16M12 7l-2 12m6-12 2 12m-4 0v5m-5 0h10"/>
+    </g>
+  </symbol>
+  <symbol id="nuclear" viewBox="0 0 28 28">
+    <g fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 23c3-5 4-9 2-15h8c-2 6-1 10 2 15H3Zm12 0c2-4 3-7 2-12h6c-1 5 0 8 2 12H15ZM7 5c-2-1 2-2 0-3m4 3c-2-1 2-2 0-3"/>
+    </g>
+  </symbol>
+  <symbol id="tower" viewBox="0 0 28 28">
+    <g fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m7 25 7-23 7 23M5 10h18M4 16h20m-13-6 6 6m0-6-6 6m-1 0 9 6H9l9-6M5 10v2m18-2v2M4 16v2m20-2v2"/>
+    </g>
+  </symbol>
+  <symbol id="wind" viewBox="0 0 28 28">
+    <g fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="14" cy="11" r="1.55"/><path d="M14 13v12m-5 0h10m-5-16 1-6c3 1 3 3 0 6m-3 3-6 1c0-3 2-4 6-2m3 1 5 5c-3 2-5 1-6-4"/>
+    </g>
+  </symbol>
+  <symbol id="hydro" viewBox="0 0 28 28">
+    <g fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 20h7l4-13h7l2 13M15 7V4h7v3m-8 8h8m-9 5h11M3 24c2-2 3-2 5 0s3 2 5 0 3-2 5 0 3 2 6 0"/>
+    </g>
+  </symbol>
+  <symbol id="battery" viewBox="0 0 28 28">
+    <g fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="8" width="19" height="12" rx="1"/><path d="M23 12h2v4h-2M8 14h5m-2.5-2.5v5m6-2.5h4"/>
+    </g>
+  </symbol>
+</svg>

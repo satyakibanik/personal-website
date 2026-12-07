@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" class="$page_class"$analytics_attr>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="$description">
+  <meta name="theme-color" content="#f5f2e8">
+  <title>$title</title>
+  <base target="_blank">
+  <style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
+  <link rel="icon" href="${base}assets/mark.png" type="image/png">
+  <link rel="stylesheet" href="$site_css">
+  <script src="$site_js" defer></script>
+  $page_assets
+</head>
+<body>
+  <a class="skip-link" href="#main" target="_self">Skip to content</a>
+  <header class="site-sidebar">
+    <div class="sidebar-inner">
+      <a class="identity" href="$base" target="_self"$home_current>
+        <span class="brand-mark" aria-hidden="true"><i></i></span>
+        <span>$name</span>
+        <small>$role</small>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu <span aria-hidden="true">+</span></button>
+      <nav id="site-nav" aria-label="Main navigation">
+        $nav
+      </nav>
+    </div>
+  </header>
+  $main
+  <footer class="site-footer">
+    <div class="frame footer-inner">
+      <a class="identity" href="$base"><span class="brand-mark" aria-hidden="true"><i></i></span><span>$name</span></a>
+      <p>Power systems engineering <span aria-hidden="true">/</span> $location</p>
+      <span class="site-hits">Site hits <strong id="site-hit-count">—</strong></span>
+    </div>
+  </footer>
+</body>
+</html>

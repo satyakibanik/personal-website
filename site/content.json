@@ -1,0 +1,337 @@
+{
+  "google_analytics_id": "",
+  "profile": {
+    "name": "Satyaki Banik",
+    "role": "Power systems engineer",
+    "location": "Troy, New York",
+    "intro": "I’m Satyaki Banik. I study how new generation and transmission connect to the grid, and what it takes to keep the system reliable.",
+    "personal_url": "https://www.satyakibanik.com/",
+    "socials": [
+      {"label": "GitHub", "icon": "github", "url": "https://github.com/satyakibanik"},
+      {"label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/satyakibanik/"},
+      {"label": "Google Scholar", "icon": "google-scholar", "url": "https://scholar.google.com/citations?user=4ALdz4QAAAAJ&hl=en&oi=ao"}
+    ],
+    "bio": [
+      "I am Satyaki Banik, a passionate power systems engineer based in Troy, New York. I completed my graduate studies at the Department of ECE, North Carolina State University, Raleigh, NC, USA (Go Pack!), where I also worked as a Graduate Research Assistant at the FREEDM Systems Center. I obtained my B.Sc. in Electrical and Electronic (EEE) Engineering from Bangladesh University of Engineering and Technology (BUET), Dhaka, Bangladesh in 2021. Prior to joining NC State, I served as an Adjunct Lecturer at the Department of EEE, BUET (alma mater).",
+      "At NYISO, I support the integration of new generation and transmission projects into New York’s power grid, contributing to clean energy goals while ensuring system reliability. My work involves power system planning and studies using tools such as PSSE, ASPEN OneLiner, and PowerGEM TARA, along with Python for automation and analysis.",
+      "My research and professional interests lie in planning, operation, and control of electrical power systems, especially with high penetration of DERs. My long-term goal is to build a research-driven career in power and energy systems, with multidisciplinary collaborations to address challenges in clean energy and sustainability (focusing on SDGs 7, 11 & 13).",
+      "Apart from academics and professional work, I actively engage in volunteering and various extracurricular activities. Feel free to explore my website to know more."
+    ]
+  },
+  "pages": [
+    {
+      "slug": "experience",
+      "nav": "Experience",
+      "title": "Professional experience",
+      "intro": "My work spans interconnection planning, power systems research, and electrical engineering education.",
+      "timeline": true,
+      "entries": [
+        {
+          "date": "Current",
+          "location": "Rensselaer, NY",
+          "id": "nyiso",
+          "title": "New York Independent System Operator",
+          "subtitle": "Power systems planning and interconnection",
+          "detail_groups": [
+            {
+              "heading": "Job responsibilities",
+              "items": [
+                "Review proposed interconnection project facilities for the New York State transmission system.",
+                "Prepare base cases for interconnection studies.",
+                "Coordinate the interconnection study process with interconnection customers, transmission owners, and consultants.",
+                "Perform steady-state, short-circuit, and stability analyses for interconnection cluster studies."
+              ]
+            },
+            {
+              "heading": "Projects",
+              "items": [
+                "Public heatmap showing estimated incremental injection capacity in MW in compliance with FERC Order 2023.",
+                "Developed Python-based graphical tools for steady-state case preparation, contingency analysis, model usability testing, and worst cluster transfer limit analysis across PSS®E, ASPEN, and TARA."
+              ]
+            }
+          ],
+          "skills": ["PTI PSS®E", "PowerGEM TARA", "ASPEN", "PSCAD", "Python", "PSS®E PSSPY", "ASPEN pyOlxAPI", "TARA pyPowerGEM"]
+        },
+        {
+          "date": "May–August 2024",
+          "location": "Glen Allen, VA",
+          "id": "dominion-energy",
+          "title": "Graduate Intern",
+          "subtitle": "Dominion Energy",
+          "description": "Summer internship in the Electric Transmission Strategic Initiatives Special Studies Group.",
+          "detail_groups": [
+            {
+              "heading": "Project work",
+              "items": [
+                "Developed a detailed electromagnetic transient (EMT) model of a utility-scale solar generation site using vendor-provided black-box inverter control models.",
+                "Investigated voltage and current harmonic distortion caused by solar PV inverter switching and identified cases that would exceed IEEE 519-2022 limits."
+              ]
+            }
+          ],
+          "skills": ["PSCAD", "ASPEN OneLiner", "PI Vision"]
+        },
+        {
+          "date": "Started Aug 2022",
+          "location": "Raleigh, NC",
+          "id": "freedm",
+          "title": "Graduate Research Assistant",
+          "subtitle": "FREEDM Systems Center · NC State University",
+          "description": "I worked on MicroC3, a U.S. Department of Energy-funded project to develop microgrid planning and control tools for equipment selection, system stability, and communications. The team validated the design through hardware-in-the-loop testing.",
+          "detail_groups": [
+            {
+              "heading": "Research contributions",
+              "items": [
+                "Modeled grid-following and grid-forming inverters and designed their controls in Simulink and PSCAD.",
+                "Validated inverter controls using OPAL-RT and Typhoon HIL real-time simulators.",
+                "Implemented inverter controls in C on Texas Instruments digital signal processors.",
+                "Modeled synchronous generators and small diesel generators for microgrid studies."
+              ]
+            }
+          ]
+        },
+        {
+          "date": "Fall 2022",
+          "location": "Raleigh, NC",
+          "title": "Graduate Teaching Assistant",
+          "subtitle": "Department of Electrical and Computer Engineering · NC State University",
+          "description": "Supported ECE 200, Introduction to Signals, Circuits and Systems."
+        },
+        {
+          "date": "Mar 2021 – May 2022",
+          "location": "Dhaka, Bangladesh",
+          "id": "buet-lecturer",
+          "title": "Adjunct Lecturer",
+          "subtitle": "Department of Electrical and Electronic Engineering · BUET",
+          "detail_groups": [
+            {
+              "heading": "Courses instructed",
+              "items": [
+                "EEE 477: Power System Protection",
+                "EEE 478: Power System Protection Laboratory",
+                "EEE 306: Power System I Laboratory",
+                "EEE 412: Power System II Laboratory",
+                "EEE 484: High Voltage Laboratory",
+                "EEE 316: Power Electronics Laboratory",
+                "EEE 312: Digital Signal Processing I Laboratory",
+                "EEE 260: Electrical and Electronic Technology Laboratory"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "education",
+      "nav": "Education",
+      "title": "Education",
+      "intro": "My electrical engineering training spans power system operation, protection, and control.",
+      "timeline": true,
+      "entries": [
+        {
+          "date": "2022–2025",
+          "location": "Raleigh, NC",
+          "id": "nc-state",
+          "title": "North Carolina State University",
+          "subtitle": "Graduate studies in Electrical Engineering",
+          "description": "Department of Electrical and Computer Engineering. I conducted research at the FREEDM Systems Center and received a University Graduate Fellowship for 2022–23.",
+          "detail_groups": [
+            {
+              "heading": "Major courses",
+              "items": [
+                "Power System Operation and Control",
+                "Power System Transients",
+                "Power System Stability and Control",
+                "Electric Power Distribution Systems",
+                "Power System Protection",
+                "Control Systems"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2016–2021",
+          "location": "Dhaka, Bangladesh",
+          "id": "buet",
+          "title": "Bangladesh University of Engineering and Technology",
+          "subtitle": "B.Sc. in Electrical and Electronic Engineering",
+          "detail_groups": [
+            {
+              "heading": "Major courses",
+              "items": [
+                "Power System Operation and Control",
+                "Power System Protection",
+                "Power System Transmission and Distribution",
+                "Energy Conversion (2 courses)",
+                "Control Systems",
+                "Numerical Techniques",
+                "Linear Algebra",
+                "Probability and Statistics"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "publications",
+      "nav": "Publications",
+      "title": "Publications",
+      "intro": "Selected papers on renewable integration, power system dynamics, and electricity demand.",
+      "entries": [
+        {
+          "date": "2027",
+          "title": "Integrated Wildfire Risk Assessment and Preventive Redispatch for Supporting Public Safety Power Shutoff Operations in Transmission Networks",
+          "skills": ["Python", "pandapower"],
+          "subtitle": "Accepted at IEEE GridEdge 2027",
+          "description": "To be presented."
+        },
+        {
+          "date": "2026",
+          "title": "Physics-Aware Evaluation of GridSFM for Post-Contingency AC Optimal Power Flow",
+          "abstract": "Repeated AC optimal power flow (AC-OPF) solves can slow contingency screening. GridSFM (Grid Small Foundation Model), a pretrained neural model from Microsoft Research, estimates post-outage voltages, generator dispatch, and branch flows from network topology and loading conditions. It also assigns a feasibility score. In this paper, GridSFM-Open v1.1 was evaluated on 899 single branch or generator outages in a 500-bus test system. Predictions were compared with AC-OPF results obtained using PowerModels.jl and Ipopt. A reference solution was accepted if a nonempty solution was returned with a feasible-point, optimal, locally solved, or almost locally solved status. The predicted operating points were independently checked for AC power balance and compliance with operating limits. For the 780 outages marked feasible by GridSFM for which the solver returned an accepted solution, the mean absolute percentage error in generation cost was 0.98%. Each of those predictions had an active-power mismatch above 10 MW at one or more buses and a reactive-power mismatch above 10 MVAr at one or more buses. At the default score threshold, 112 of the 114 outages without an accepted AC-OPF solution were marked feasible by GridSFM. In 110 of those 114 outages, at least one island was found to be unable to balance active power within its generation limits. The median ratio of AC-OPF solve time to GridSFM prediction time was 3.75. Verification and repair times were not measured. The study recommends that the predicted voltages and dispatch be checked against the post-outage AC power-balance equations and operating limits before a GridSFM prediction is used to rule out an outage for further analysis.",
+          "skills": ["Python", "Julia (PowerModels.jl)"],
+          "link": {"label": "ResearchGate", "url": "https://www.researchgate.net/publication/418892005_Physics-Aware_Evaluation_of_GridSFM_for_Post-Contingency_AC_Optimal_Power_Flow"},
+          "secondary_link": {"label": "Companion site", "url": "https://satyakibanik.github.io/physics-aware-gridsfm-evaluation/"}
+        },
+        {
+          "date": "2024",
+          "title": "EMT Model Development and Power Quality Investigation of a Utility Solar Site",
+          "abstract": "Dominion Energy’s Net-Zero Commitment requires DEV to produce 100% of its electricity using renewable energy by 2045. This commitment will result in a high penetration of solar sites. Integrating large-scale solar farms into bulk electric grids poses several challenges due to the switching dynamics of the inverters. In Dominion Energy Virginia (DEV) territory, many solar PV sites are connected to medium- to high-voltage grids. For these reasons, it was imperative for us to develop electromagnetic transient (EMT) models to accurately assess the propagation of switching harmonics at solar PV sites, as well as to examine their impact on the nearby distribution grid. This paper describes a detailed EMT model that was developed based on a Dominion site that primarily generates solar PV. Vendor-provided black-box control models were used for the solar PV inverters. The developed EMT model was used to evaluate the propagation of current and voltage harmonic distortions under various circuit configurations and simulated weather conditions. The paper concludes by identifying critical cases where voltage and current harmonic would violate the IEEE 519-2022 standard, thus helping utilities to gain insight on certain operational scenarios. The detailed EMT model developed in this study will help the utility to model and predict power quality issues in the planning and operational stages, and consequently will provide better control of solar generation sites under different operating conditions.",
+          "skills": ["PSCAD"],
+          "subtitle": "CIGRE Grid of the Future Symposium",
+          "description": "An electromagnetic transient model of a utility-scale solar plant for investigating inverter-related power quality issues.",
+          "link": {"label": "CIGRE proceedings", "url": "https://www.e-cigre.org/publications/detail/coll-ral-2024-grid-of-the-future-raleigh-2024.html"},
+          "secondary_link": {"label": "ResearchGate", "url": "https://www.researchgate.net/publication/389987945_EMT_Model_Development_and_Power_Quality_Investigation_of_a_Utility_Solar_Site"}
+        },
+        {
+          "date": "2024",
+          "title": "On Simulation of Power Systems and Microgrid Components with SystemC-AMS",
+          "abstract": "Cyber-physical systems such as microgrids consist of interconnected components, localized power systems, and distributed energy resources with clearly defined electrical boundaries. They can function independently but can also work in tandem with the main grid. Power system converters and their control loops play an essential role in stabilizing grids and interfacing a microgrid with the main grid. The optimal selection of microgrid components for installation is expensive. Simulation of microgrids provides a cost-effective solution. However, when studying the electromagnetic transient response, their simulation is slow. Furthermore, software packages facilitating electromagnetic transient response may be prohibitively expensive. This paper presents a faster method for simulating the electromagnetic transient response of microgrid components using SystemC-AMS. We present a use case of a photovoltaic grid-following inverter with a phase-locked loop to track reference active and reactive power. Our results demonstrate that the simulation performed using SystemC-AMS is roughly three times faster than the benchmark simulation conducted using Simulink. Our implementation of a photovoltaic grid-following inverter equipped with a phase-locked loop for monitoring reference active and reactive power reveals that the simulation executed using SystemC-AMS is approximately three times faster than the benchmark simulation carried out using Simulink. Our implementation adopts a model-based design and produces a library of components that can be used to construct increasingly complex grid architectures. Additionally, the C-based nature allows for the integration of external libraries for added real-time capability and optimization functionality. We also present a use case for real-time simulation using a DC microgrid with a constant resistive load.",
+          "skills": ["MATLAB", "Simulink"],
+          "subtitle": "arXiv preprint",
+          "description": "Uses SystemC-AMS to simulate electromagnetic transients in microgrid components.",
+          "link": {"label": "arXiv", "url": "https://arxiv.org/abs/2407.06217"}
+        },
+        {
+          "date": "2024",
+          "title": "Model-based Design Tool for Cyber-physical Power Systems using SystemC-AMS",
+          "abstract": "Cyber-physical power systems, such as grids, integrate computational and communication components with physical systems to introduce novel functions and improve resilience and fault tolerance. These systems employ computational components and real-time controllers to meet power demands. Microgrids, comprising interconnected components, energy resources within defined electrical boundaries, computational elements, and controllers, offer a solution for integrating renewable energy sources and ensuring resilience in electricity demand. Simulating these cyber-physical systems (CPS) is vital for grid design, as it facilitates the modeling and control of both continuous physical processes and discrete-time power converters and controllers. This paper presents a model-based design tool for simulating cyber-physical power systems, including microgrids, using SystemC-AMS. The adoption of SystemC-AMS enables physical modeling with both native components from the SystemC-AMS library and user-defined computational elements. We observe that SystemC-AMS can accurately produce the electromagnetic transient responses essential for analyzing grid stability. Additionally, we demonstrate the effectiveness of SystemC-AMS through use cases that simulate grid-following inverters. Comparing the SystemC-AMS implementation to one in Simulink reveals that SystemC-AMS offers a more rapid simulation. A design tool like this could support microgrid designers in making informed decisions about the selection of microgrid components prior to installation and deployment.",
+          "skills": ["MATLAB", "Simulink"],
+          "subtitle": "arXiv preprint",
+          "description": "Presents a SystemC-AMS design tool for modeling cyber-physical power systems and compares inverter simulations with Simulink.",
+          "link": {"label": "arXiv", "url": "https://arxiv.org/abs/2406.17785"}
+        },
+        {
+          "date": "2023",
+          "title": "A RoCoF-constrained underfrequency load shedding scheme with static voltage stability-based zoning approach",
+          "abstract": "The modern power system is proliferating in terms of size, capacity, and nature of integrated components. Such expansion engendered an increasing risk of system strength and security, posing a more significant operational challenge to power system operators (PSO). The frequency dynamics of the system under numerous possible contingencies serve as a metric to evaluate how efficiently the grid is being controlled. There are a couple of defensive mechanisms in case of inadvertent contingency events, namely—inertial response, governor control, underfrequency load shedding, and dispatch control. Inertial response and governor control institute the primary line of defense to arrest the frequency variation and Rate of Change of Frequency (RoCoF) and are triggered automatically from the dispatched machines. However, the final defense mechanism – load shedding (LS) – is designed and often controlled by the operators. There are numerous methodologies of how LS can be designed and implemented in a power system, many of which rely on some manipulation of historical operational data. Although it has been a widespread practice for PSOs to divide the grid into several zones for higher operation and control advantage, there has been very little research on how LS mechanisms can make use of the zonal allocation to tend to the local grid needs for more secure and reliable network performance. To this extent, this paper proposes a static voltage stability-based zoning mechanism using Fisher–Jenks natural breaks algorithm. The zoning scheme uses the reactive power margin of buses to cluster them into several zones. Subsequently, unique underfrequency load shedding (UFLS) schemes are devised for each zone stemming from the frequency response characteristics of that zone, particularly RoCoF. The proposed RoCoF-constrained zonal UFLS scheme is tested on IEEE Standard 39 bus network. The zonal scheme not only shows significant improvement in frequency response in individual zones over conventional UFLS schemes but also achieves that with less load shedding throughout the grid.",
+          "skills": ["PSS®E", "Python"],
+          "subtitle": "Sustainable Energy, Grids and Networks",
+          "description": "Proposes a zonal underfrequency load shedding scheme that accounts for voltage stability and the rate of change of frequency.",
+          "link": {"label": "ScienceDirect", "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352467723000887"}
+        },
+        {
+          "date": "2021",
+          "title": "Inertia Constrained Economic Dispatch in a Renewable Dominated Power System",
+          "abstract": "The increasing incorporation of renewable energy into the electricity grid is making the grid vulnerable to any contingency as system inertia is decreasing gradually with the growing non-synchronous penetration. This growing proliferation of renewable energy challenges the secure operation of power system. This paper proposes an inertia constraint economic dispatch method which ensures the adequacy of minimum inertia at all dispatch periods. The proposed method protects the system during any contingency in terms of frequency stability. A significant improvement in system frequency nadir and RoCoF is shown, yet keeping enough headroom to provide primary frequency response to the system.",
+          "skills": ["PSS®E", "Python", "Excel VBA"],
+          "subtitle": "IEEE PES ISGT Latin America",
+          "description": "An economic dispatch formulation that accounts for minimum system inertia and headroom for primary frequency response.",
+          "link": {"label": "IEEE Xplore", "url": "https://ieeexplore.ieee.org/document/9542998"}
+        },
+        {
+          "date": "2021",
+          "title": "Impact of COVID-19 Pandemic on Electricity Generation and Demand Patterns of Bangladesh Power System",
+          "abstract": "The lives of people around the world have been heavily affected due to the unprecedented outbreak of 2019 novel coronavirus, more commonly known as COVID-19 pandemic. The situation is no more just an economic and public health crisis, rather a disruption in all aspects of the society of which electricity grid is no exception. Electrical utilities and operators of many affected countries of the world have found themselves in a precarious position. Due to governmental restrictions to contain the virus within the country, the grid experienced drastic change in electricity generation and demand patterns. In this paper, the change in daily load curve of Bangladesh is analyzed and compared to that of previous years. Comparison is made between system demand pattern before and after country-wide governmental restrictions were enacted. The results from the study provides valuable insights into Bangladesh power system under a natural and global contingency.",
+          "skills": ["Python", "Excel"],
+          "subtitle": "IEEE Region 10 Symposium (TENSYMP)",
+          "description": "An analysis of changes in Bangladesh’s daily load curves and generation patterns during pandemic restrictions.",
+          "link": {"label": "IEEE Xplore", "url": "https://ieeexplore.ieee.org/document/9550991"}
+        },
+        {
+          "date": "2019",
+          "title": "Estimation of Minimum Synchronous Inertia in Renewable Dominated Power System",
+          "abstract": "Due to high proliferation of wind and PV generation in modern power systems, maintaining adequate synchronous inertia has been a challenging task. Being non-synchronous machines, wind and PV generators cannot provide inherent system inertia to keep system frequency within satisfactory limits during any contingency such as an interconnection trip or a generator trip. This paper proposes a robust technique for real time estimation of minimum required synchronous inertia subject to desired frequency nadir and ROCOF at a fixed contingency in-between dispatch cycles in a renewable prolific network.",
+          "skills": ["PSS®E", "Python", "Excel VBA"],
+          "subtitle": "IEEE PEEIACON",
+          "description": "A method for estimating the synchronous inertia needed to meet frequency nadir and rate-of-change-of-frequency limits after a contingency.",
+          "link": {"label": "IEEE Xplore", "url": "https://ieeexplore.ieee.org/document/9071937"}
+        }
+      ]
+    },
+    {
+      "slug": "projects",
+      "nav": "Projects",
+      "title": "Projects",
+      "intro": "Power systems studies using benchmark networks to investigate how the grid responds under stress.",
+      "entries": [
+        {
+          "date": "2026",
+          "title": "Bangladesh Electric Grid Dashboard",
+          "skills": ["Python", "JavaScript", "GitHub Actions"],
+          "subtitle": "Grid data visualization",
+          "description": "An interactive dashboard for exploring electricity demand, generation, and operational trends in Bangladesh.",
+          "link": {"label": "Open dashboard", "url": "https://satyakibanik.github.io/Projects/begd/?v=2&date=2026-12-05#overview"}
+        },
+        {
+          "date": "2020",
+          "title": "Zonal under-frequency load shedding",
+          "skills": ["PSS®E", "Python"],
+          "subtitle": "Frequency response · IEEE 39-bus test system",
+          "description": "The objective of this project was to implement a Under-Frequency Load Shedding (UFLS) scheme where the whole network would be divided into multiple zones based on Fast Voltage Stability Index (FVSI). IEEE Standard 39-bus system (New England Power System) was the experiment test-bed for the project. The FVSI-based zonal UFLS scheme showed significant improvement in system RoCoF and frequency nadir."
+        },
+        {
+          "date": "2019",
+          "title": "Transmission insulator string efficiency",
+          "skills": ["MATLAB"],
+          "subtitle": "Transmission engineering · Capacitance ratios",
+          "description": "Investigated how the ratio of shunt capacitance to self-capacitance affects the voltage distribution and efficiency of transmission tower insulator strings."
+        },
+        {
+          "date": "2018",
+          "title": "Voltage stability on a modified 14-bus system",
+          "skills": ["PowerWorld"],
+          "subtitle": "Voltage stability · PowerWorld Simulator",
+          "description": "In recent years, increasing demand and lack of new generation and transmission networks have forced power transmission and distribution systems to operate closer to their security limits. In addition, due to the penetration of renewable energy based distributed generators; distribution systems are becoming more vulnerable to voltage instability problem. Voltage instability or collapse is believed to be a local load bus problem, which can cause trouble to the entire system and depends mostly on load conditions in the system.\n\nIn this project, P-V and Q-V curve method of determining voltage stability of IEEE standard modified 14 bus system is carried out and the results are shown. Powerworld Simulator 20 GSO environment has been used for performance analysis."
+        }
+      ]
+    },
+    {
+      "slug": "honors",
+      "nav": "Honors",
+      "title": "Honors and awards",
+      "intro": "Selected academic and engineering awards.",
+      "entries": [
+        {"date": "2022–2023", "title": "University Graduate Fellowship", "subtitle": "North Carolina State University"},
+        {"date": "2021", "title": "IEEE PES Humanitarian Technology Project Design Competition", "subtitle": "Winning team · Team TYRO", "description": "Team project on solar-powered water purification."},
+        {"date": "2019", "title": "Honda Young Engineer and Scientist’s Award", "subtitle": "Honda Foundation"},
+        {"date": "2016–2021", "title": "Dean’s List and University Merit Scholarship", "subtitle": "Bangladesh University of Engineering and Technology"}
+      ]
+    },
+    {
+      "slug": "cv",
+      "nav": "CV",
+      "title": "Curriculum vitae",
+      "intro": "My academic, research, and professional record.",
+      "preview_url": "https://drive.google.com/file/d/1yeh16kuUUKKFjGN2ib3tR-RZ1oFybpi6/preview",
+      "entries": [
+        {
+          "date": "PDF",
+          "title": "Satyaki Banik",
+          "subtitle": "Curriculum vitae",
+          "link": {"label": "View PDF on Google Drive", "url": "https://drive.google.com/file/d/1yeh16kuUUKKFjGN2ib3tR-RZ1oFybpi6/view?usp=drive_link"}
+        }
+      ]
+    },
+    {
+      "slug": "contact",
+      "nav": "Contact",
+      "title": "Contact",
+      "intro": "Get in touch about power systems engineering or research collaboration.",
+      "entries": [
+        {"date": "Email", "title": "Write to me", "email_base64": "c2F0eWFraS5iYW5pay5iZEBnbWFpbC5jb20="},
+        {"date": "LinkedIn", "title": "Connect on LinkedIn", "link": {"label": "Satyaki Banik", "url": "https://www.linkedin.com/in/satyakibanik/"}}
+      ]
+    }
+  ]
+}
